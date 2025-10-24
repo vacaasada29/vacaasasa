@@ -1,0 +1,49 @@
+body {
+	background-color: rgb(207, 255, 239);
+	font-family: "Courgette", cursive;
+	font-size: 16px;
+	margin: 0;
+	padding: 0;
+}
+
+h1 {
+	font-family: "Creepster", system-ui;
+	color: rgb(31, 136, 101);
+	letter-spacing: 3px;
+	text-align: center;
+	font-size: clamp(2.5rem, 5vw, 3rem);
+	margin-bottom: 5px;
+}
+
+hr {
+	border: 2px solid #e77979;
+	box-shadow: 0 0 5px #333;
+}
+
+.primer {
+	text-align: center;
+	color: #e75c0b;
+	font-size: clamp(0.8rem, 7vw, 1.3rem);
+}
+
+.subtitulos {
+	border: solid 3px #5dfa8c;
+	width: 90%;
+	margin: auto;
+	text-align: center;
+	font-size: 1.1em;
+	color: darkslateblue;
+	margin-bottom: 30px;
+}
+
+.link {
+	text-align: center;
+	width: 500px;
+}
+
+@media(max-width:700px) {
+	.link img {
+    display: block;
+    width: 80%;
+	}
+}

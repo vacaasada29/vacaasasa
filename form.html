@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="form.css">
+</head>
+<body>
+    <div id="formulario">
+    <h1>Registro de usuarios</h1>
+		<form autocomplete="off" action="https://formsubmit.co/el/guhume" method="post">
+			<fieldset> <!-- Agrupa información de contacto -->
+				<legend>INFORMACION DE CONTACTO</legend>
+				<label for="nombre">Nombre</label>
+				<input placeholder="Nombre" type="text" id="nombre" name="nombre" required><br><br>
+
+				<label for="apellido">Apellido</label>
+				<input placeholder="Apellido" type="text" id="apellido" name="apellido" required><br><br>
+
+				<label for="fechaNacimiento">Fecha de nacimiento</label>
+				<input type="date" id="fechaNacimiento" name="fechaNacimiento" required><br><br>
+
+				<p><b>Genero</b>:</p>
+				<input type="radio" id="masculino" name="genero" value="masculino" required>
+				<label for="masculino">Masculino</label><br>
+
+				<input type="radio" id="femenino" name="genero" value="femenino" required>
+				<label for="femenino">Femenino</label><br>
+
+				<input type="radio" id="otro" name="genero" value="otro" required>
+				<label for="otro">Otro</label>
+			</fieldset>
+
+			<fieldset> <!-- Agrupa información de cuenta -->
+				<legend>INFORMACION DE CUENTA</legend>
+				<label for="email">Correo electronico</label>
+				<input placeholder="Correo electronico" type="email" id="email" name="email" required><br><br>
+
+				<label for="telefono">Numero de telefono</label>
+				<input placeholder="Numero de celular" type="tel" id="telefono" name="telefono" required><br><br>
+
+				<label for="direccion">Direccion</label><br>
+				<textarea placeholder="Direccion" id="direccion" name="direccion" rows="4" cols="50"></textarea><br><br>
+
+				<label for="contraseña">Contraseña</label>
+				<input placeholder="Contraseña" type="password" id="contraseña" name="contraseña" required><br><br>
+
+				<label for="confirmarContraseña">Confirmar contraseña</label>
+				<input placeholder="Confirmar contraseña" type="password" id="confirmarContraseña" name="confirmarContraseña" required>
+			</fieldset>
+
+			<fieldset> <!-- Agrupa preferencias -->
+				<legend>PREFERENCIAS</legend>
+				<label for="colorFavorito">seleccionar un color faborito:</label>
+				<select id="colorFavorito" name="colorFavorito">
+					<option value="" disabled selected>colores</option>
+					<option value="Rojo">Rojo</option>
+					<option value="Verde">Verde</option>
+					<option value="Azul">Azul</option>
+					<option value="Amarillo">Amarillo</option>
+				</select><br><br>
+
+				<input type="checkbox" id="aceptarTerminos" name="aceptarTerminos" required>
+				<label for="aceptarTerminos">Acepto los terminos y condiciones</label>
+			</fieldset>
+
+			<input type="submit" value="Registrar">
+		</form>
+	</div>
+    <div class="volver">
+        <a href="index.html">volver al inicio</a>
+    </div>
+    
+</body>
+</html>

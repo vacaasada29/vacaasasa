@@ -1,0 +1,164 @@
+<!DOCTYPE html> <!-- Define el tipo de documento (HTML5) -->
+<html lang="es"> <!-- Indica que el idioma principal del contenido es español -->
+<head>
+	<title>document</title> <!-- Título de la pestaña del navegador -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Creepster&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Courgette&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+	<!-- Encabezado principal con texto centrado -->
+	<h1>Soy un humano</h1> <!-- Encabezado nivel 1 -->
+	<hr> <!-- Línea horizontal para separar contenido -->
+	<p class="primer"><b>Esta es mi primera pagina, aunque muy sencilla. Como html no es muy dificil, pronto estare mas adelante</b></p> <!-- Párrafo en negrita -->
+	<p class="primer"><i>Aqui va un segundo parrafo</i></p> <!-- Párrafo en cursiva -->
+	<div class="subtitulos">
+    <h2>Soy un humano</h2> <!-- Encabezado nivel 2 -->
+	  <h3>Soy un humano</h3> <!-- Encabezado nivel 3 -->
+	  <h4>Soy un humano</h4> <!-- Encabezado nivel 4 -->
+	  <h5>Soy un humano</h5> <!-- Encabezado nivel 5 -->
+	  <h6>Soy un humano</h6> <!-- Encabezado nivel 6 -->
+	  <p>soy un humano</p> <!-- Párrafo -->
+  </div>
+
+	<hr>
+
+	<!-- Enlaces y una imagen clickeable -->
+	<!-- <a href="form.html">contactame</a><br> --> <!-- Enlace que se abre en otra pestaña -->
+
+	<div class="link" >
+    <a href="form.html">
+		  <img class="gatouno" title="PRESIONA PARA REGSTRARTE" alt="lindo gatito mirandote" src="https://www.whiskas.com.ar/sites/g/files/fnmzdf4921/files/2022-11/eduquer-son-Chaton-comment-bien-eduquer-son-Chaton-mobile.jpg">
+	  </a><br> <!-- Imagen que sirve como enlace -->
+  </div>
+
+	<a href="#">ir a google</a>
+	<!-- Texto con formato especial (espaciado exacto) -->
+		<p>Deletreos de armonía</p>
+		<p>que ensaya inexperta mano.</p>
+		<p>Hastío. Cacofonía</p>
+		<p>del sempiterno piano</p>
+		<p>que yo de niño escuchaba</p>
+		<p>soñando... no sé con qué,</p>
+		<p>con algo que no llegaba,</p>
+		<p>todo lo que ya se fue.</p>
+	
+	<!-- Formulario con botones tipo radio -->
+	<div id="formuno">
+		<form action="https://formsubmit.co/juniorninoponce@gmail.com" method="POST">
+			<p>Cual es tu sistema operativo?</p>
+		<!-- Cada radio representa una opción diferente -->
+			<input id="lin" type="radio" name="sistemas" value="linux">
+			<label for="lin">linux</label><br>
+
+			<input id="mac" type="radio" name="sistemas" value="macos">
+			<label for="mac">macos</label><br>
+
+			<input id="os" type="radio" name="sistemas" value="os/2" checked>
+			<label for="os">os/2</label><br>
+
+			<input id="uni" type="radio" name="sistemas" value="unix">
+			<label for="uni">unix</label><br>
+
+			<input id="win" type="radio" name="sistemas" value="windows">
+			<label for="win">windows</label><br>
+
+		<input type="submit" value="enviar"> <!-- Botón para enviar formulario -->
+	</form>
+	</div>
+
+	<!-- Listas -->
+	<p><b>frutas:</b></p>
+	<ul> <!-- Lista sin orden -->
+		<li>manzanas</li>
+		<li>fresas</li>
+		<li>mango</li>
+	</ul>
+
+	<p><b>verduras:</b></p>
+	<ol> <!-- Lista ordenada -->
+		<li>lechuga</li>
+		<li>tomate</li>
+		<li>apio
+			<ol type="i"> <!-- Sublista con números romanos -->
+				<li>carro</li>
+				<li>moto</li>
+				<li>camion</li>
+			</ol>
+		</li>
+		<li>ajo</li>
+		<li>brocoli</li>
+		<li>col</li>
+	</ol>
+
+	<!-- Imágenes alineadas -->
+	<div style="text-align: left;">
+		<img width="500" alt="gato salvaje" src="https://www.muyinteresante.com/wp-content/uploads/sites/5/2022/10/12/6346a7d3ec310.jpeg">
+		<p>gato 1</p>
+	</div>
+
+	<div style="text-align: center;">
+		<img width="500" alt="gato feo" src="https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/10E9B/production/_109757296_gettyimages-1128004359.jpg.webp">
+		<p>gato 2</p>
+	</div>
+
+	<div style="text-align: right;">
+		<img width="500" alt="gato comiendo manzana" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7ZKpjfaXWZWKUNY0aRSCKZHFYEwdDuf5Scg&s">
+		<p>gato 3</p>
+	</div>
+
+	<!-- Formulario de selección de color -->
+	<form action="https://formsubmit.co/el/guhume" method="post">
+		<p>Cual es tu color preferido</p>
+		<select name="ColorPreferido" required> <!-- Lista desplegable -->
+			<option value="" disabled selected>selecciona un color</option>
+			<option value="rojo">rojo</option>
+			<option value="verde">verde</option>
+			<option value="azul">azul</option>
+			<option value="amarillo">amarillo</option>
+		</select><br>
+		<input type="submit">
+	</form>
+
+	<!-- Formulario de selección de edad -->
+	<form action="https://formsubmit.co/el/guhume" method="post">
+		<p> cual es tu rango de edad</p>
+		<select name="rango de edad" required>
+			<option value="" disabled selected>edad</option>
+			<option value="18-40">18-40</option>
+			<option value="41-64">41-64</option>
+			<option value="65-120">65-120</option>
+		</select><br>
+		<input type="submit" value="enviar">
+	</form>
+
+	<!-- Tabla con 3 columnas y 3 filas -->
+	<table style="width: 70%;">
+		<tr>
+			<th>columna 1</th>
+			<th>columna 2</th>
+			<th>columna 3</th>
+		</tr>
+		<tr>
+			<td>fila 1</td>
+			<td>fila 2</td>
+			<td>fila 3</td>
+		</tr>
+		<tr>
+			<td>fila 1</td>
+			<td>fila 2</td>
+			<td>fila 3</td>
+		</tr>
+	</table>
+
+	<!-- Formulario completo de registro -->
+	
+	
+</body>
+</html>
